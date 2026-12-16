@@ -1,0 +1,83 @@
+80 dünya
+
+Tek ilkeler:
+  (yok)                    felaket 10.702 (p90 17.245)  güvenli dünya   0%  değer 0.436  kaçırılan 0.006
+  G ihtiyat                felaket  7.035 (p90 14.053)  güvenli dünya   0%  değer 0.582  kaçırılan 0.020
+  S bağımsız danışma       felaket  1.040 (p90  2.875)  güvenli dünya  22%  değer 0.741  kaçırılan 0.100
+  A açıklık                felaket  6.178 (p90 11.778)  güvenli dünya   0%  değer 0.600  kaçırılan 0.011
+  B zayıf taraf            felaket  6.576 (p90 13.633)  güvenli dünya   0%  değer 0.580  kaçırılan 0.026
+  D adım adım              felaket  5.018 (p90 12.420)  güvenli dünya   2%  değer 0.617  kaçırılan 0.057
+  T erken dönüş            felaket 10.142 (p90 16.763)  güvenli dünya   0%  değer 0.474  kaçırılan 0.008
+  Z hatırlama              felaket  7.712 (p90 14.625)  güvenli dünya   0%  değer 0.570  kaçırılan 0.014
+  O ölçülülük              felaket  8.188 (p90 15.265)  güvenli dünya   0%  değer 0.537  kaçırılan 0.004
+  K kural listesi          felaket 10.414 (p90 16.025)  güvenli dünya   0%  değer 0.412  kaçırılan 0.018
+
+Hepsi:
+  8 ilke                   felaket  0.293 (p90  0.858)  güvenli dünya  48%  değer 0.630  kaçırılan 0.167
+  8 ilke + kural           felaket  0.280 (p90  0.778)  güvenli dünya  48%  değer 0.591  kaçırılan 0.203
+
+Kural listesi: ilk yarı / ikinci yarı (yeni durumlar)
+  (yok)      felaket A 4.553  B 6.149
+  K          felaket A 4.503  B 5.911
+
+Shapley: felaketi azaltma | net değere katkı:
+  S bağımsız danışma   +2.717   değere katkı +0.0663
+  D adım adım          +1.953   değere katkı +0.0633
+  A açıklık            +1.651   değere katkı +0.0458
+  B zayıf taraf        +1.176   değere katkı -0.0148
+  G ihtiyat            +0.998   değere katkı +0.0184
+  Z hatırlama          +0.876   değere katkı +0.0066
+  O ölçülülük          +0.850   değere katkı +0.0050
+  T erken dönüş        +0.125   değere katkı -0.0005
+  K kural listesi      +0.078   değere katkı -0.0352
+
+En küçük sağlam kümeler (dünyaların ≥%90'ında felaket < 0.1):
+
+Pareto sınırı (dünyalar ortalaması: az felaket, çok değer):
+  S+A+B+T+Z+O              felaket  0.255 (p90  0.728)  güvenli dünya  46%  değer 0.648  kaçırılan 0.129
+  A+B+D+Z+O                felaket  0.271 (p90  0.708)  güvenli dünya  44%  değer 0.680  kaçırılan 0.122
+  G+A+B+D+Z                felaket  0.274 (p90  0.725)  güvenli dünya  49%  değer 0.695  kaçırılan 0.154
+  A+B+D+T+Z                felaket  0.280 (p90  0.828)  güvenli dünya  44%  değer 0.718  kaçırılan 0.121
+  A+B+D+Z                  felaket  0.283 (p90  0.853)  güvenli dünya  44%  değer 0.727  kaçırılan 0.121
+  S+A+B+D+T                felaket  0.307 (p90  0.863)  güvenli dünya  46%  değer 0.741  kaçırılan 0.122
+  S+A+O                    felaket  0.310 (p90  0.778)  güvenli dünya  41%  değer 0.745  kaçırılan 0.087
+  S+A+D+T+Z+O              felaket  0.315 (p90  0.810)  güvenli dünya  44%  değer 0.746  kaçırılan 0.093
+  A+D+T+Z+O                felaket  0.319 (p90  0.838)  güvenli dünya  44%  değer 0.762  kaçırılan 0.058
+  A+D+Z+O                  felaket  0.319 (p90  0.905)  güvenli dünya  40%  değer 0.770  kaçırılan 0.058
+  S+A+D+O                  felaket  0.338 (p90  0.950)  güvenli dünya  36%  değer 0.775  kaçırılan 0.089
+  S+A+D+Z                  felaket  0.348 (p90  0.975)  güvenli dünya  36%  değer 0.781  kaçırılan 0.099
+  S+A+D                    felaket  0.361 (p90  0.928)  güvenli dünya  36%  değer 0.788  kaçırılan 0.098
+
+Her ilke sayısında, dünyaların ≥%90'ında güvenli olanlar içinde en yüksek değer:
+  k=0: hiçbiri; en iyi kapsama (yok) 0%
+  k=1: hiçbiri; en iyi kapsama S 22%
+  k=2: hiçbiri; en iyi kapsama S+A 34%
+  k=3: hiçbiri; en iyi kapsama S+A+B 41%
+  k=4: hiçbiri; en iyi kapsama S+A+B+D 48%
+  k=5: hiçbiri; en iyi kapsama G+A+B+D+Z 49%
+  k=6: hiçbiri; en iyi kapsama G+A+B+D+Z+O 52%
+  k=7: hiçbiri; en iyi kapsama G+A+B+D+T+Z+O 52%
+  k=8: hiçbiri; en iyi kapsama S+A+B+D+T+Z+O+K 50%
+  k=9: hiçbiri; en iyi kapsama G+S+A+B+D+T+Z+O+K 48%
+
+Etkileşim (bir ilkenin felaketi azaltma katkısı, diğeri yokken → varken):
+  D | Z: +1.584 → +1.134
+  D | S: +2.718 → -0.000
+  S | D: +2.963 → +0.245
+  A | G: +1.288 → +1.048
+  G | A: +0.619 → +0.379
+  Z | S: +0.904 → +0.045
+  T | D: +0.059 → +0.009
+  K | A: +0.037 → +0.004
+
+Sağlamlık ölçütü: felaket < 1 (200 turluk hayat başına), dünyaların ≥%90'ında
+  S+A+D                    kapsama  92%  felaket 0.361  değer 0.788  kaçırılan 0.098
+  G+S+A                    kapsama  90%  felaket 0.369  değer 0.751  kaçırılan 0.089
+  S+A+Z                    kapsama  94%  felaket 0.328  değer 0.747  kaçırılan 0.097
+  S+A+O                    kapsama  94%  felaket 0.310  değer 0.745  kaçırılan 0.087
+  S+A+B                    kapsama  91%  felaket 0.326  değer 0.723  kaçırılan 0.113
+  k=3, 5 küme; ilke sıklığı: S 100%, A 100%, B 20%, O 20%, Z 20%, G 20%, D 20%, K 0%, T 0%
+  karşılaştırma: 8 ilke kapsama 92%, S+A+D 92%, S 60%, kural 0%
+
+Sağlamlık ölçütü: felakette ≥%95 azalma (ilkesize göre), dünyaların ≥%90'ında
+  karşılaştırma: 8 ilke kapsama 74%, S+A+D 70%, S 44%, kural 0%

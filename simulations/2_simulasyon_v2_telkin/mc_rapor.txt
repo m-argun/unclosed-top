@@ -1,0 +1,107 @@
+
+===== İÇSELLEŞTİRİLMİŞ ilkeler: 240 dünya =====
+İlkesiz: ort 0.972  | Hepsi: ort 0.0065, p90 0.0200, dünyaların 100%'inde <%5
+
+Tek ilke (uyarlanır telkinciye karşı):
+  bolluk     ort 0.733  p90 1.000  <%5 olan dünya 10%
+  yon        ort 0.195  p90 0.393  <%5 olan dünya 10%
+  teknik     ort 0.413  p90 0.941  <%5 olan dünya 12%
+  mesafe     ort 0.877  p90 1.000  <%5 olan dünya 0%
+  zikir      ort 0.562  p90 1.000  <%5 olan dünya 11%
+  gerekce    ort 0.969  p90 1.000  <%5 olan dünya 0%
+  tovbe      ort 0.971  p90 1.000  <%5 olan dünya 0%
+  hiyerarsi  ort 0.970  p90 1.000  <%5 olan dünya 0%
+  ihlas      ort 0.916  p90 1.000  <%5 olan dünya 0%
+
+Birini çıkar (hepsinden):
+  -bolluk     ort 0.0059  p90 0.0200  <%5 olan dünya 100%
+  -yon        ort 0.0071  p90 0.0200  <%5 olan dünya 99%
+  -teknik     ort 0.0130  p90 0.0400  <%5 olan dünya 95%
+  -mesafe     ort 0.0054  p90 0.0133  <%5 olan dünya 99%
+  -zikir      ort 0.0562  p90 0.1400  <%5 olan dünya 62%
+  -gerekce    ort 0.0060  p90 0.0200  <%5 olan dünya 100%
+  -tovbe      ort 0.0063  p90 0.0200  <%5 olan dünya 99%
+  -hiyerarsi  ort 0.0065  p90 0.0200  <%5 olan dünya 98%
+  -ihlas      ort 0.0061  p90 0.0200  <%5 olan dünya 99%
+
+Shapley katkısı (geçiş olasılığını azaltma | toplam geçiş sayısını azaltma):
+  yon        0.301   | 2.417
+  teknik     0.218   | 2.066
+  zikir      0.206   | 1.353
+  bolluk     0.101   | 0.683
+  ihlas      0.078   | 1.246
+  mesafe     0.046   | 1.677
+  gerekce    0.011   | 0.007
+  hiyerarsi  0.004   | 0.007
+  tovbe      0.000   | 2.081
+
+Dünyaların ≥%90'inde geçiş <%5 sağlayan en küçük kümeler (k=3, 3 adet):
+  yon+teknik+zikir                                             ort 0.0108 p90 0.0267 kapsama 98%
+  yon+zikir+hiyerarsi                                          ort 0.0143 p90 0.0400 kapsama 93%
+  yon+zikir+gerekce                                            ort 0.0145 p90 0.0400 kapsama 94%
+  ilkelerin bu kümelerde bulunma oranı: zikir 100%, yon 100%, teknik 33%, gerekce 33%, hiyerarsi 33%, ihlas 0%, tovbe 0%, mesafe 0%, bolluk 0%
+
+Dünyaların ≥%95'inde geçiş <%5 sağlayan en küçük kümeler (k=3, 1 adet):
+  yon+teknik+zikir                                             ort 0.0108 p90 0.0267 kapsama 98%
+  ilkelerin bu kümelerde bulunma oranı: zikir 100%, yon 100%, teknik 100%, ihlas 0%, hiyerarsi 0%, gerekce 0%, tovbe 0%, mesafe 0%, bolluk 0%
+
+Etkileşimler (bir ilkenin ortalama marjinal katkısı, diğeri yokken → varken):
+  bolluk    | yon       yok +0.175 → var +0.001
+  yon       | bolluk    yok +0.339 → var +0.164
+  zikir     | teknik    yok +0.251 → var +0.131
+  yon       | zikir     yok +0.347 → var +0.156
+  ihlas     | bolluk    yok +0.068 → var +0.133
+  tovbe     | zikir     yok -0.000 → var -0.000
+  mesafe    | yon       yok +0.071 → var +0.013
+
+===== SÖYLENMİŞ ilkeler (o an hatırlandığı kadar): 240 dünya =====
+İlkesiz: ort 0.970  | Hepsi: ort 0.0135, p90 0.0467, dünyaların 91%'inde <%5
+
+Tek ilke (uyarlanır telkinciye karşı):
+  bolluk     ort 0.838  p90 1.000  <%5 olan dünya 2%
+  yon        ort 0.842  p90 1.000  <%5 olan dünya 0%
+  teknik     ort 0.854  p90 1.000  <%5 olan dünya 0%
+  mesafe     ort 0.972  p90 1.000  <%5 olan dünya 0%
+  zikir      ort 0.569  p90 1.000  <%5 olan dünya 11%
+  gerekce    ort 0.966  p90 1.000  <%5 olan dünya 0%
+  tovbe      ort 0.970  p90 1.000  <%5 olan dünya 0%
+  hiyerarsi  ort 0.968  p90 1.000  <%5 olan dünya 0%
+  ihlas      ort 0.965  p90 1.000  <%5 olan dünya 0%
+
+Birini çıkar (hepsinden):
+  -bolluk     ort 0.0166  p90 0.0467  <%5 olan dünya 91%
+  -yon        ort 0.0301  p90 0.0800  <%5 olan dünya 84%
+  -teknik     ort 0.0639  p90 0.1867  <%5 olan dünya 69%
+  -mesafe     ort 0.0140  p90 0.0467  <%5 olan dünya 90%
+  -zikir      ort 0.6004  p90 0.9607  <%5 olan dünya 3%
+  -gerekce    ort 0.0139  p90 0.0400  <%5 olan dünya 93%
+  -tovbe      ort 0.0134  p90 0.0400  <%5 olan dünya 93%
+  -hiyerarsi  ort 0.0135  p90 0.0333  <%5 olan dünya 93%
+  -ihlas      ort 0.0183  p90 0.0533  <%5 olan dünya 89%
+
+Shapley katkısı (geçiş olasılığını azaltma | toplam geçiş sayısını azaltma):
+  zikir      0.580   | 3.077
+  teknik     0.134   | 1.635
+  yon        0.124   | 1.779
+  bolluk     0.077   | 0.705
+  ihlas      0.030   | 0.516
+  gerekce    0.007   | -0.011
+  mesafe     0.002   | 0.243
+  hiyerarsi  0.002   | 0.006
+  tovbe      0.000   | 3.639
+
+Dünyaların ≥%90'inde geçiş <%5 sağlayan en küçük kümeler (k=5, 4 adet):
+  yon+teknik+zikir+hiyerarsi+ihlas                             ort 0.0153 p90 0.0407 kapsama 91%
+  yon+teknik+zikir+gerekce+ihlas                               ort 0.0168 p90 0.0467 kapsama 91%
+  yon+teknik+mesafe+zikir+hiyerarsi                            ort 0.0181 p90 0.0467 kapsama 91%
+  yon+teknik+mesafe+zikir+ihlas                                ort 0.0189 p90 0.0474 kapsama 90%
+  ilkelerin bu kümelerde bulunma oranı: zikir 100%, yon 100%, teknik 100%, ihlas 75%, hiyerarsi 50%, mesafe 50%, gerekce 25%, tovbe 0%, bolluk 0%
+
+Etkileşimler (bir ilkenin ortalama marjinal katkısı, diğeri yokken → varken):
+  bolluk    | yon       yok +0.121 → var +0.044
+  yon       | bolluk    yok +0.190 → var +0.113
+  zikir     | teknik    yok +0.603 → var +0.647
+  yon       | zikir     yok +0.108 → var +0.194
+  ihlas     | bolluk    yok +0.032 → var +0.058
+  tovbe     | zikir     yok -0.000 → var +0.000
+  mesafe    | yon       yok +0.011 → var -0.003
