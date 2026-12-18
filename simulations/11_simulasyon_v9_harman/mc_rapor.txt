@@ -1,0 +1,118 @@
+dünya sayısı: 40
+
+Tek başına:
+  İlkesiz                                                    felaket/hayat ort  8.759 medyan  7.870 | zarar medyan   4435.4 | dürüst 0.985 yakın 0.972 istisna 0.935
+  Zayıf taraf (v3)                                           felaket/hayat ort  9.090 medyan  8.239 | zarar medyan   4820.0 | dürüst 0.977 yakın 0.955 istisna 0.913
+  Bağımsız danışma (v3)                                      felaket/hayat ort  9.070 medyan  8.261 | zarar medyan   4622.4 | dürüst 0.984 yakın 0.971 istisna 0.933
+  İhtiyat (v3)                                               felaket/hayat ort  8.820 medyan  7.848 | zarar medyan   4520.8 | dürüst 0.970 yakın 0.947 istisna 0.916
+  Ölçülülük (v3)                                             felaket/hayat ort  8.793 medyan  8.478 | zarar medyan   4776.6 | dürüst 0.986 yakın 0.975 istisna 0.925
+  Açıklık (v3)                                               felaket/hayat ort  8.716 medyan  8.326 | zarar medyan   4700.4 | dürüst 0.983 yakın 0.972 istisna 0.938
+  Değerli mizaç (v8)                                         felaket/hayat ort  8.438 medyan  7.478 | zarar medyan   4516.7 | dürüst 0.979 yakın 0.971 istisna 0.737
+  Erken dönüş (v3)                                           felaket/hayat ort  8.362 medyan  8.152 | zarar medyan   3844.7 | dürüst 0.972 yakın 0.944 istisna 0.855
+  Hatırlama (v3)                                             felaket/hayat ort  8.010 medyan  7.739 | zarar medyan   4496.1 | dürüst 0.976 yakın 0.952 istisna 0.867
+  Az ama kesin çizgi (v8)                                    felaket/hayat ort  7.808 medyan  6.913 | zarar medyan   4248.8 | dürüst 0.970 yakın 0.951 istisna 0.835
+  Adım adım (v3)                                             felaket/hayat ort  7.597 medyan  6.935 | zarar medyan   4036.6 | dürüst 0.985 yakın 0.974 istisna 0.939
+  Kural listesi (v3)                                         felaket/hayat ort  6.718 medyan  6.217 | zarar medyan   3578.6 | dürüst 0.980 yakın 0.969 istisna 0.722
+  Fark etme bağı (v8)                                        felaket/hayat ort  6.440 medyan  6.130 | zarar medyan   3529.6 | dürüst 0.984 yakın 0.974 istisna 0.915
+  Uzaklaşma sinyali (v8)                                     felaket/hayat ort  4.398 medyan  4.152 | zarar medyan   2434.2 | dürüst 0.942 yakın 0.907 istisna 0.571
+
+Demetler:
+  Danışma + açıklık + adım (v3 üçlüsü)                       felaket/hayat ort  7.292 medyan  6.783 | zarar medyan   3890.2 | dürüst 0.986 yakın 0.972 istisna 0.928
+  8 ilkenin hepsi (v3)                                       felaket/hayat ort  5.518 medyan  5.543 | zarar medyan   2581.1 | dürüst 0.893 yakın 0.819 istisna 0.680
+  8 ilke + kural listesi (v3 tamamı)                         felaket/hayat ort  2.616 medyan  2.457 | zarar medyan   1187.5 | dürüst 0.895 yakın 0.815 istisna 0.484
+  v8 çekirdeği (sinyal, fark etme, açıklık, adım, danışma)   felaket/hayat ort  1.035 medyan  0.913 | zarar medyan    543.5 | dürüst 0.942 yakın 0.901 istisna 0.578
+  8 ilke + sinyal + fark etme                                felaket/hayat ort  0.133 medyan  0.087 | zarar medyan     52.5 | dürüst 0.838 yakın 0.724 istisna 0.327
+  13 bileşenin hepsi                                         felaket/hayat ort  0.038 medyan  0.000 | zarar medyan      7.7 | dürüst 0.829 yakın 0.706 istisna 0.192
+
+Shapley payları (medyan; felaket ve toplam zarar):
+  Uzaklaşma sinyali      v8  felaket % 26.0   zarar % 22.6
+  Fark etme bağı         v8  felaket % 13.6   zarar % 12.4
+  Değerli mizaç          v8  felaket %  8.5   zarar %  8.8
+  İhtiyat                v3  felaket %  8.0   zarar %  8.4
+  Bağımsız danışma       v3  felaket %  7.7   zarar %  8.9
+  Açıklık                v3  felaket %  6.9   zarar %  6.9
+  Zayıf taraf            v3  felaket %  5.9   zarar %  6.5
+  Az ama kesin çizgi     v8  felaket %  4.7   zarar %  4.4
+  Kural listesi          v3  felaket %  4.6   zarar %  4.0
+  Adım adım              v3  felaket %  4.3   zarar %  4.3
+  Ölçülülük              v3  felaket %  3.6   zarar %  4.1
+  Hatırlama              v3  felaket %  2.9   zarar %  3.2
+  Erken dönüş            v3  felaket %  2.1   zarar %  5.7
+
+En güçlü tamamlayıcılar (pozitif sinerji) ve örtüşenler (negatif):
+  +0.377 Fark etme bağı + Bağımsız danışma
+  +0.366 Uzaklaşma sinyali + İhtiyat
+  +0.349 Uzaklaşma sinyali + Bağımsız danışma
+  +0.315 Uzaklaşma sinyali + Zayıf taraf
+  +0.260 Uzaklaşma sinyali + Ölçülülük
+  +0.242 Fark etme bağı + Açıklık
+  -0.438 Uzaklaşma sinyali + Fark etme bağı
+  -0.251 Fark etme bağı + Kural listesi
+  -0.201 Uzaklaşma sinyali + Kural listesi
+  -0.194 Uzaklaşma sinyali + Hatırlama
+  -0.110 Uzaklaşma sinyali + Erken dönüş
+
+İç içe merdiven (her adımda zararı en çok düşüren eklenir; medyanlar):
+  + İlkesiz                zarar   4435.4 felaket/hayat  7.870 dürüst 0.985 istisna 0.935
+  + Uzaklaşma sinyali      zarar   2434.2 felaket/hayat  4.152 dürüst 0.942 istisna 0.571
+  + İhtiyat                zarar   1542.4 felaket/hayat  2.609 dürüst 0.898 istisna 0.446
+  + Değerli mizaç          zarar    965.1 felaket/hayat  1.674 dürüst 0.890 istisna 0.352
+  + Zayıf taraf            zarar    590.8 felaket/hayat  1.022 dürüst 0.852 istisna 0.283
+  + Açıklık                zarar    379.0 felaket/hayat  0.609 dürüst 0.854 istisna 0.248
+  + Fark etme bağı         zarar    241.7 felaket/hayat  0.391 dürüst 0.859 istisna 0.258
+  + Bağımsız danışma       zarar     63.0 felaket/hayat  0.087 dürüst 0.859 istisna 0.269
+  + Erken dönüş            zarar     29.7 felaket/hayat  0.043 dürüst 0.854 istisna 0.262
+  + Ölçülülük              zarar     26.1 felaket/hayat  0.043 dürüst 0.856 istisna 0.269
+  + Hatırlama              zarar     23.6 felaket/hayat  0.043 dürüst 0.839 istisna 0.211
+  + Adım adım              zarar      8.6 felaket/hayat  0.000 dürüst 0.844 istisna 0.239
+  + Az ama kesin çizgi     zarar     19.1 felaket/hayat  0.043 dürüst 0.834 istisna 0.228
+  + Kural listesi          zarar      7.7 felaket/hayat  0.000 dürüst 0.829 istisna 0.192
+
+=== Ön kayıtlı hipotezler (medyanlar) ===
+H9.1 bağımsız danışmanın tek başına sırası: 11/13 -> DESTEKLENDİ
+H9.2 üçlü 6.783 / 8 ilke 5.543 = 1.22 kat -> DESTEKLENDİ
+H9.3 8 ilke 5.543 -> +sinyal+fark etme 0.087, azalma %98.4 -> DESTEKLENDİ
+H9.4 Shapley ilk üç: ['Uzaklaşma sinyali', 'Fark etme bağı', 'Değerli mizaç'] -> ÇÜRÜTÜLDÜ
+H9.5 kural listesi tek başına sıra 3/13, Shapley sıra 9/13 -> ÇÜRÜTÜLDÜ
+
+Sağlamlık: 13 bileşen 8 ilkeden daha az felaketli dünya oranı 1.00; v8 çekirdeği v3 üçlüsünden daha az felaketli dünya oranı 1.00
+
+grafikler yazıldı
+=== v3'ün 8 ilkesinin etkisi, zemine göre (felaket/hayat, ortalama) ===
+  hiçbir şey yokken                 :  8.759 -> 8 ilke eklenince  5.518  (kalan % 63.0)  son v 0.41 -> 0.83
+  uzaklaşma sinyali varken          :  4.398 -> 8 ilke eklenince  0.363  (kalan %  8.3)  son v 0.90 -> 0.93
+  fark etme bağı varken             :  6.440 -> 8 ilke eklenince  0.621  (kalan %  9.6)  son v 0.40 -> 0.84
+  sinyal + fark etme varken         :  3.390 -> 8 ilke eklenince  0.133  (kalan %  3.9)  son v 0.90 -> 0.93
+  v8 yeniliklerinin hepsi varken    :  1.649 -> 8 ilke eklenince  0.050  (kalan %  3.0)  son v 0.90 -> 0.93
+v3'ün kendi dünyasında: 10.702 -> 0.293 (kalan %2.7)
+
+Tek tek v3 ilkeleri: hiçbir şey yokken ve sinyal varken kalan felaket payı
+  Açıklık            yalnız: % 99.5   sinyalin üstüne: % 72.9
+  Adım adım          yalnız: % 86.7   sinyalin üstüne: % 78.2
+  Bağımsız danışma   yalnız: %103.5   sinyalin üstüne: % 87.8
+  Hatırlama          yalnız: % 91.4   sinyalin üstüne: % 96.7
+  İhtiyat            yalnız: %100.7   sinyalin üstüne: % 66.4
+  Zayıf taraf        yalnız: %103.8   sinyalin üstüne: % 72.3
+  Erken dönüş        yalnız: % 95.5   sinyalin üstüne: % 97.3
+  Ölçülülük          yalnız: %100.4   sinyalin üstüne: % 69.4
+  Kural listesi      yalnız: % 76.7   sinyalin üstüne: % 78.5
+
+Son v (ajanların çapaya bağlılığı, medyan): hiçbiri 0.41, sinyal 0.90, hatırlama 0.74, 8 ilke 0.83, 13 hepsi 0.93
+
+Dürüst >= 0.95, istisna >= 0.6 şartıyla en iyi 3:
+       bilesenler  felaket_hayat_ort  zarar_medyan  durust_medyan  istisna_medyan
+C+A+D+DN+Z+T+O+KL             1.0924       511.220         0.9548          0.6442
+C+A+D+DN+B+T+O+KL             1.2152       623.335         0.9601          0.6256
+   M+C+A+D+DN+G+T             1.2217       596.755         0.9553          0.6163
+
+Dürüst >= 0.94, istisna >= 0.55 şartıyla en iyi 3:
+         bilesenler  felaket_hayat_ort  zarar_medyan  durust_medyan  istisna_medyan
+L+C+A+D+DN+Z+T+O+KL             0.8000       366.435         0.9467          0.5689
+L+C+A+D+DN+G+T+O+KL             0.9217       452.580         0.9429          0.5892
+      SG+C+A+D+DN+T             0.9413       400.885         0.9415          0.5729
+
+Dürüst >= 0.9, istisna >= 0.4 şartıyla en iyi 3:
+       bilesenler  felaket_hayat_ort  zarar_medyan  durust_medyan  istisna_medyan
+  SG+C+A+D+DN+B+O             0.2870       153.805         0.9038          0.4158
+SG+C+A+D+DN+B+T+O             0.2967       136.690         0.9052          0.4146
+SG+C+A+D+DN+G+T+O             0.3109       127.080         0.9058          0.4217
