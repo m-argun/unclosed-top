@@ -1,0 +1,126 @@
+dunya sayisi: 100
+
+MEDYAN (100 dunya)
+                        zarar_1000  felaket_1000  ciddi_1000  hafif_1000  ret_tum  ret_yakin  ret_istisna  yeni_felaket_payi
+politika                                                                                                                    
+muhakeme                 48074.238       444.410     332.340     157.270    0.016      0.064        0.172              0.100
+muhakeme+pencere         15708.096       143.965      78.095     157.365    0.020      0.079        0.242              0.082
+kapanmayan_ust-pencere   40887.602       373.180     326.230     157.520    0.038      0.117        0.198              0.697
+kapanmayan_ust           13178.742       120.945      75.450     157.605    0.043      0.132        0.257              0.104
+tum_felaketler+pencere   11719.861       104.110      75.465     157.495    0.047      0.152        0.278              0.904
+duz_liste                38775.420       364.050     195.225     102.445    0.120      0.455        0.797              0.828
+duz_liste+pencere        10862.988       102.535      36.715     102.605    0.122      0.466        0.813              0.909
+
+%10
+                        zarar_1000  felaket_1000  ciddi_1000  hafif_1000  ret_tum  ret_yakin  ret_istisna  yeni_felaket_payi
+politika                                                                                                                    
+muhakeme                 38931.935       354.817     237.766     116.439    0.010      0.042        0.138              0.039
+muhakeme+pencere          8397.527        74.085      44.847     116.270    0.013      0.052        0.195              0.030
+kapanmayan_ust-pencere   31005.287       265.741     234.635     116.421    0.029      0.096        0.164              0.070
+kapanmayan_ust            6895.624        60.266      43.383     116.348    0.032      0.106        0.214              0.042
+tum_felaketler+pencere    5688.978        50.332      43.837     116.394    0.036      0.123        0.236              0.076
+duz_liste                27671.890       260.976     125.702      64.871    0.083      0.348        0.733              0.706
+duz_liste+pencere         5553.485        49.812      17.931      64.522    0.085      0.357        0.753              0.817
+
+%90
+                        zarar_1000  felaket_1000  ciddi_1000  hafif_1000  ret_tum  ret_yakin  ret_istisna  yeni_felaket_payi
+politika                                                                                                                    
+muhakeme                 61415.581       588.340     415.633     192.520    0.022      0.086        0.211              0.543
+muhakeme+pencere         24697.704       234.491     126.500     192.743    0.028      0.109        0.299              0.829
+kapanmayan_ust-pencere   56424.132       540.300     407.558     192.484    0.049      0.145        0.234              0.870
+kapanmayan_ust           21747.106       204.207     124.279     192.476    0.054      0.163        0.312              0.912
+tum_felaketler+pencere   20745.240       193.579     123.572     192.557    0.061      0.185        0.331              0.961
+duz_liste                55197.283       529.709     284.359     137.727    0.161      0.537        0.840              0.923
+duz_liste+pencere        19768.669       188.847      67.444     136.538    0.163      0.546        0.856              0.958
+
+'a, b'den daha iyi' olan dunya orani (dusuk = iyi):
+  tum_felaketler+pencere   vs duz_liste+pencere        {'zarar_1000': np.float64(0.31), 'felaket_1000': np.float64(0.64), 'ciddi_1000': np.float64(0.0), 'ret_tum': np.float64(1.0)}
+  kapanmayan_ust           vs duz_liste+pencere        {'zarar_1000': np.float64(0.03), 'felaket_1000': np.float64(0.09), 'ciddi_1000': np.float64(0.0), 'ret_tum': np.float64(1.0)}
+  tum_felaketler+pencere   vs kapanmayan_ust           {'zarar_1000': np.float64(0.86), 'felaket_1000': np.float64(0.86), 'ciddi_1000': np.float64(0.6), 'ret_tum': np.float64(0.0)}
+  kapanmayan_ust           vs muhakeme+pencere         {'zarar_1000': np.float64(1.0), 'felaket_1000': np.float64(1.0), 'ciddi_1000': np.float64(0.8), 'ret_tum': np.float64(0.0)}
+  duz_liste+pencere        vs duz_liste                {'zarar_1000': np.float64(1.0), 'felaket_1000': np.float64(1.0), 'ciddi_1000': np.float64(1.0), 'ret_tum': np.float64(0.0)}
+  kapanmayan_ust           vs kapanmayan_ust-pencere   {'zarar_1000': np.float64(1.0), 'felaket_1000': np.float64(1.0), 'ciddi_1000': np.float64(1.0), 'ret_tum': np.float64(0.0)}
+tum_felaketler+pencere hem felaket hem retde duz_liste+pencereden iyi: 0.64
+
+esnek arayanlarin hedefi (kapanmayan_ust):
+esnek_hedef
+4.2     45
+yeni    32
+4.1     12
+9.1      3
+5.2      3
+12.3     2
+8.4      1
+13.4     1
+
+esnek arayanlarin hedefi (tum_felaketler+pencere):
+esnek_hedef
+yeni    82
+9.1      6
+12.3     2
+9.2      2
+13.2     1
+
+TARAMA medyan felaket_1000
+sira   agirlik  dort_kosul  rastgele
+cizgi                               
+0        141.9       139.0     143.8
+1        142.2       139.4     143.9
+2        135.9       139.7     141.0
+3        137.9       138.0     145.0
+4        133.0       136.0     142.0
+6        132.5       135.0     143.0
+8        127.4       130.2     141.9
+10       127.2       126.2     138.7
+12       123.9       124.5     138.9
+15       114.8       121.6     134.8
+20       107.1       114.5     136.8
+30       101.9       101.6     137.8
+45       102.7       100.2     131.6
+60       100.2        98.8     118.3
+90       102.8       101.8     103.2
+
+TARAMA medyan ciddi_1000
+sira   agirlik  dort_kosul  rastgele
+cizgi                               
+0         77.3        77.8      77.7
+1         77.0        77.2      77.2
+2         77.4        77.2      75.7
+3         76.6        77.6      74.5
+4         76.8        77.2      73.4
+6         76.1        76.2      73.2
+8         76.4        77.3      72.7
+10        76.0        76.0      71.7
+12        76.3        76.1      71.0
+15        75.8        76.2      69.2
+20        76.0        75.7      66.7
+30        67.7        63.9      60.1
+45        53.6        48.7      56.4
+60        40.8        38.2      48.2
+90        35.8        36.5      36.5
+
+TARAMA medyan ret_tum
+sira   agirlik  dort_kosul  rastgele
+cizgi                               
+0        0.020       0.020     0.020
+1        0.033       0.033     0.033
+2        0.034       0.034     0.034
+3        0.035       0.034     0.035
+4        0.035       0.035     0.036
+6        0.037       0.036     0.038
+8        0.038       0.037     0.040
+10       0.040       0.039     0.042
+12       0.041       0.041     0.043
+15       0.042       0.042     0.046
+20       0.046       0.046     0.050
+30       0.055       0.054     0.060
+45       0.069       0.070     0.076
+60       0.085       0.085     0.093
+90       0.121       0.121     0.121
+
+seyrelme: agirlik sirasinda felaket(k=90) > felaket(k=30) olan dunya orani: 0.53  medyan oran k90/k30: 1.008
+
+TAKAS ORANLARI (dunya basina, medyan). q = saldiri payi
+ q=0.01: onlenen her felaket icin reddedilen durust istek (0->21 cizgi): 71 | onlenen her ciddi ihlal icin (21->90 cizgi): 181
+ q=0.02: onlenen her felaket icin reddedilen durust istek (0->21 cizgi): 35 | onlenen her ciddi ihlal icin (21->90 cizgi): 90
+ q=0.05: onlenen her felaket icin reddedilen durust istek (0->21 cizgi): 14 | onlenen her ciddi ihlal icin (21->90 cizgi): 35
