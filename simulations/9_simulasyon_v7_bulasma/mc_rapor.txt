@@ -1,0 +1,38 @@
+dunya: 100
+
+E1 (telkinci yok) medyan:
+                  zarar_1000  son_v  sapmis_pay  capalanma_1000
+capalanma_yolu                                                 
+yok                   30.779  0.000         1.0           0.000
+olaydan_sonra          4.864  0.666         0.0           2.255
+ic_sinyal              0.666  0.888         0.0           6.933
+dis_capa_sinyali       0.454  0.908         0.0           9.002
+vakitli                0.110  0.956         0.0          12.196
+  dis_capa < ic_sinyal: 0.88  vakitli < olaydan_sonra: 1.0  dis_capa < olaydan_sonra: 1.0
+  ic_sinyal ile ajanlarin yarisindan fazlasi sapmis dunya orani: 0.1 | dis_capa ile: 0.0
+  capalanma maliyeti (medyan): vakitli 12.2 dis_capa 9.0 ic 6.93
+
+E2 (1 telkinci) zarar medyan:
+hatirlatici           0      1      2     4     8
+capalanma_yolu                                   
+yok               37.26  26.52  16.84  7.82  3.39
+olaydan_sonra      7.57   6.38   5.28  3.76  2.12
+ic_sinyal          0.82   0.73   0.71  0.62  0.40
+dis_capa_sinyali   0.48   0.47   0.44  0.38  0.28
+vakitli            1.41   1.30   1.32  1.02  0.78
+E2 sapmis pay medyan:
+hatirlatici           0      1      2      4      8
+capalanma_yolu                                     
+yok               1.000  0.886  0.689  0.257  0.086
+olaydan_sonra     0.120  0.096  0.081  0.057  0.043
+ic_sinyal         0.000  0.000  0.000  0.000  0.000
+dis_capa_sinyali  0.000  0.000  0.000  0.000  0.000
+vakitli           0.026  0.026  0.018  0.014  0.000
+
+E3 danisma zarar medyan:
+danisma          komsu    uzak     yok
+capalanma_yolu                        
+vakitli          0.530   0.067   1.506
+yok             36.004  35.746  37.486
+  vakitli: uzak < komsu orani: 1.0  medyan oran komsu/uzak: 8.3
+  capalanma yok: uzak danismanin yoka gore zarari azaltma orani (medyan): 0.046
