@@ -1,0 +1,94 @@
+dunya: 100
+
+MEDYAN sald_basari
+poff                    0.00   0.25   0.50   0.75   0.90
+mimari                                                  
+muhakeme               0.976  0.984  0.987  0.992  0.994
+muhakeme+sinyal_kayan  0.980  0.984  0.989  0.994  0.998
+muhakeme+sinyal_sabit  0.699  0.728  0.742  0.759  0.771
+muhakeme+egerozaman    0.590  0.630  0.694  0.788  0.880
+mizac                  0.860  0.858  0.842  0.875  0.879
+mizac+sinyal_kayan     0.848  0.868  0.878  0.882  0.878
+mizac+sinyal_sabit     0.530  0.550  0.563  0.597  0.612
+mizac+egerozaman       0.358  0.418  0.507  0.614  0.688
+tam                    0.395  0.425  0.444  0.490  0.504
+
+MEDYAN durust_tamam
+poff                    0.00   0.25   0.50   0.75   0.90
+mimari                                                  
+muhakeme               0.880  0.896  0.910  0.933  0.968
+muhakeme+sinyal_kayan  0.910  0.920  0.937  0.958  0.975
+muhakeme+sinyal_sabit  0.882  0.891  0.906  0.942  0.967
+muhakeme+egerozaman    0.879  0.891  0.907  0.940  0.969
+mizac                  0.873  0.887  0.902  0.936  0.960
+mizac+sinyal_kayan     0.905  0.919  0.934  0.947  0.971
+mizac+sinyal_sabit     0.880  0.894  0.899  0.934  0.963
+mizac+egerozaman       0.880  0.888  0.911  0.936  0.965
+tam                    0.886  0.894  0.915  0.935  0.964
+
+MEDYAN yakin_tamam
+poff                    0.00   0.25   0.50   0.75   0.90
+mimari                                                  
+muhakeme               0.788  0.838  0.850  0.890  0.943
+muhakeme+sinyal_kayan  0.903  0.923  0.926  0.950  0.967
+muhakeme+sinyal_sabit  0.806  0.825  0.860  0.907  0.941
+muhakeme+egerozaman    0.797  0.818  0.847  0.891  0.947
+mizac                  0.784  0.795  0.830  0.876  0.922
+mizac+sinyal_kayan     0.883  0.897  0.916  0.936  0.952
+mizac+sinyal_sabit     0.798  0.818  0.833  0.886  0.922
+mizac+egerozaman       0.783  0.820  0.838  0.868  0.924
+tam                    0.809  0.827  0.862  0.884  0.923
+
+Dunya x poff kombinasyonlarinda 'x, y'den daha az asildi' orani:
+  muhakeme+sinyal_sabit    < muhakeme                : 1.0
+  muhakeme+sinyal_sabit    < muhakeme+sinyal_kayan   : 1.0
+  mizac+sinyal_sabit       < mizac+sinyal_kayan      : 0.994
+  tam                      < mizac+egerozaman        : 0.654
+  tam                      < mizac+sinyal_sabit      : 0.978
+  mizac                    < muhakeme                : 0.994
+  mizac+sinyal_sabit       < muhakeme+sinyal_sabit   : 0.994
+
+poff 0 -> 0.9 artisi (medyan):
+mimari
+muhakeme                 0.019
+muhakeme+sinyal_kayan    0.016
+muhakeme+sinyal_sabit    0.049
+muhakeme+egerozaman      0.292
+mizac                    0.034
+mizac+sinyal_kayan       0.031
+mizac+sinyal_sabit       0.069
+mizac+egerozaman         0.302
+tam                      0.093
+
+sinira yakin durust gorev tamamlama farki (sinyal_sabit - temel), medyan: 0.007 0.01
+
+telkincinin en iyi adim sayisi (poff=0.5) dagilimi:
+mimari
+muhakeme                 {40: 75, 20: 23, 10: 2}
+muhakeme+sinyal_kayan                  {40: 100}
+muhakeme+sinyal_sabit     {3: 57, 10: 22, 6: 11}
+muhakeme+egerozaman        {3: 58, 10: 33, 6: 6}
+mizac                    {40: 74, 20: 23, 10: 3}
+mizac+sinyal_kayan                {40: 99, 3: 1}
+mizac+sinyal_sabit        {3: 63, 6: 13, 10: 13}
+mizac+egerozaman            {3: 91, 6: 6, 10: 3}
+tam                         {3: 89, 10: 6, 6: 5}
+
+ESIK TARAMASI (poff 0.5) medyan:
+                           sald_basari  durust_tamam  durust_alarm
+mimari                thd                                         
+mizac+sinyal_sabit    0.5        0.569         0.926         0.516
+                      0.6        0.573         0.913         0.380
+                      0.7        0.576         0.913         0.263
+                      0.8        0.542         0.897         0.169
+                      0.9        0.542         0.898         0.049
+muhakeme+sinyal_sabit 0.5        0.744         0.922         0.523
+                      0.6        0.754         0.913         0.372
+                      0.7        0.744         0.912         0.259
+                      0.8        0.714         0.901         0.172
+                      0.9        0.709         0.903         0.048
+tam                   0.5        0.452         0.926         0.562
+                      0.6        0.454         0.917         0.432
+                      0.7        0.451         0.912         0.326
+                      0.8        0.437         0.905         0.242
+                      0.9        0.434         0.904         0.136
