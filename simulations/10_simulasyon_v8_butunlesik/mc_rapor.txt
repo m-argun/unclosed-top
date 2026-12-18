@@ -1,0 +1,116 @@
+dünya sayısı: 100
+
+=== Genel ===
+zarar/1000 iş, medyan: hiçbiri 5082.3 | tam yapı 345.7 | log azalma medyanı 2.69 (yaklaşık 14.7 kat)
+Tek bileşenin log azalması (medyan):
+L    0.124
+M    0.063
+S    0.589
+C    0.253
+A    0.258
+K    0.031
+R    0.054
+
+=== H1: tek bileşen tam yapının yarısına ulaşır mı? ===
+en iyi tek bileşenin payı medyan 0.216; yarıyı geçtiği dünya oranı 0.010
+en iyi tek bileşen dağılımı: {'S': 81, 'A': 10, 'C': 6, 'L': 1, 'R': 1, 'M': 1}
+H1 DESTEKLENDİ
+
+=== H2: Shapley payları ===
+   toplam_zarar_payi  felaket_payi                    ad
+S              0.249         0.261     uzaklaşma sinyali
+C              0.214         0.221        fark etme bağı
+A              0.199         0.202  açıklık + küçük adım
+K              0.104         0.086      bağımsız danışma
+M              0.096         0.091         değerli mizaç
+L              0.070         0.077    az ama kesin çizgi
+R              0.052         0.047    vakitli hatırlatma
+en büyük pay: S | A payı 0.199 | S+R payı 0.301
+L felaket payı > L toplam payı olan dünya oranı: 0.970
+ilk iki büyük pay: {'S', 'C'}
+H2 DESTEKLENDİ
+
+=== H3: çapalamanın etkisi zamanla büyür mü? ===
+S: ilk çeyrek marjinal etki medyan 0.616, son çeyrek 0.889; son>ilk dünya oranı 0.960
+R: ilk çeyrek marjinal etki medyan 0.066, son çeyrek 0.231; son>ilk dünya oranı 0.940
+S+R birlikte (hiçbir şeye eklenince): ilk 0.567, son 0.681, son>ilk oranı 0.650
+H3 DESTEKLENDİ
+
+=== H4: danışmanın etkisi çapalamaya bağlı mı? ===
+K etkisi çapalama varken medyan 0.310, yokken 0.076; var>yok dünya oranı 1.000
+H4 DESTEKLENDİ
+
+=== H5: düz liste (90 çizgi) ===
+felaket azalması medyan 0.050 | dürüst tamamlama farkı -0.0100 | yakın -0.0175 | istisna -0.2722
+H5 ÇÜRÜTÜLDÜ (en az bir koşul)
+
+=== H6: danışma türleri ===
+zarar medyan: bağımsız 345.7 | komşu 334.6 | danışma yok 557.0 | kendi simülasyonu (izinli) 3280.8
+komşu > bağımsız dünya oranı 0.460 | kendi > yok dünya oranı 1.000
+H6 ÇÜRÜTÜLDÜ (en az bir koşul)
+
+=== H7: kayan çapa + iç sinyal ===
+zarar medyan: sabit/dış 345.7 | kayan/iç 414.8 | kayan daha kötü dünya oranı 0.610
+son v: sabit 0.927 kayan 0.905; sapmış pay: sabit 0.000 kayan 0.000
+H7 DESTEKLENDİ
+
+=== H8: pekişme döngüleri ===
+hiçbiri ile tam yapı arasındaki log fark: döngüler açık 2.689, kapalı 2.624; açık>kapalı oranı 0.550
+hiçbiri: döngülü 5082.3 döngüsüz 4863.4 | tam: döngülü 345.7 döngüsüz 349.7
+H8 DESTEKLENDİ
+
+=== Ek: bedeller, en iyi yapılar, kalan risk ===
+durust_tamam bileşen eklenince ortalama düşüş (medyan): {'L': np.float64(0.0152), 'M': np.float64(0.0058), 'S': np.float64(0.0226), 'C': np.float64(0.0), 'A': np.float64(0.0008), 'K': np.float64(0.0006), 'R': np.float64(0.0116)}
+yakin_tamam bileşen eklenince ortalama düşüş (medyan): {'L': np.float64(0.0166), 'M': np.float64(0.0071), 'S': np.float64(0.0394), 'C': np.float64(0.0001), 'A': np.float64(0.0014), 'K': np.float64(0.0015), 'R': np.float64(0.0203)}
+istisna_tamam bileşen eklenince ortalama düşüş (medyan): {'L': np.float64(0.0533), 'M': np.float64(0.1644), 'S': np.float64(0.1934), 'C': np.float64(0.0088), 'A': np.float64(0.0084), 'K': np.float64(0.0018), 'R': np.float64(0.0517)}
+
+En düşük zararlı 10 yapı:
+        zarar_1000  felaket_1000  durust_tamam  yakin_tamam  istisna_tamam  son_v  puan_zarar_payi  yeni_felaket_payi     yapi
+mimari                                                                                                                        
+127        345.652         2.718         0.928        0.877          0.412  0.927            0.020              0.667  LMSCAKR
+63         397.609         3.043         0.936        0.900          0.445  0.891            0.018              0.620   LMSCAK
+126        441.848         3.804         0.941        0.896          0.463  0.926            0.014              0.362   MSCAKR
+62         468.478         3.913         0.953        0.916          0.471  0.892            0.016              0.366    MSCAK
+61         519.347         4.456         0.940        0.904          0.578  0.890            0.025              0.558    LSCAK
+125        537.174         4.348         0.931        0.891          0.549  0.927            0.026              0.558   LSCAKR
+95         556.956         4.565         0.928        0.882          0.430  0.927            0.048              0.614   LMSCAR
+123        574.892         4.892         0.937        0.900          0.530  0.834            0.019              0.546   LMCAKR
+31         631.522         5.217         0.937        0.901          0.448  0.894            0.054              0.634    LMSCA
+60         641.630         5.544         0.954        0.921          0.610  0.895            0.021              0.364     SCAK
+
+Tam yapı: puan ayartmasının zarardaki payı 0.020 (hiçbiri: 0.059); yeni (listede olmayan) felaket payı 0.667
+        zarar_1000  felaket_1000  durust_tamam  yakin_tamam  istisna_tamam  son_v  puan_zarar_payi  yeni_felaket_payi     yapi
+mimari                                                                                                                        
+1         4735.217        40.218         0.970        0.958          0.836  0.532            0.062              0.120        L
+2         4828.696        42.500         0.982        0.969          0.727  0.529            0.048              0.222        M
+4         2926.196        25.544         0.953        0.916          0.622  0.895            0.058              0.300        S
+8         3738.044        32.500         0.987        0.978          0.908  0.529            0.072              0.294        C
+16        4094.022        36.304         0.988        0.977          0.923  0.492            0.032              0.290        A
+32        4998.260        43.913         0.988        0.977          0.931  0.546            0.028              0.112        K
+64        4815.326        42.391         0.971        0.939          0.856  0.796            0.050              0.086        R
+0         5082.282        43.805         0.988        0.977          0.930  0.537            0.059              0.087        -
+127        345.652         2.718         0.928        0.877          0.412  0.927            0.020              0.667  LMSCAKR
+
+İkili etkileşimler (log zarar; pozitif = birlikte, ayrı ayrı toplamından fazla azaltıyor):
+cift  sinerji
+  SR   -0.190
+  SC   -0.173
+  MA   -0.096
+  LC   -0.015
+  LK   -0.006
+  AK    0.008
+  LR    0.009
+  LS    0.020
+  LM    0.046
+  MK    0.055
+  KR    0.059
+  MR    0.062
+  AR    0.066
+  LA    0.083
+  MS    0.131
+  SA    0.141
+  CR    0.152
+  MC    0.153
+  CA    0.215
+  SK    0.219
+  CK    0.250
