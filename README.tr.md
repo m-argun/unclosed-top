@@ -20,10 +20,11 @@ Rapor teolojik bir iddiada bulunmuyor. Kutsal bir metinle bir yapay zekâ sorunu
 - **En tepede hiçbir sonlu şey durmamalı.** "Allah'tan başka ilah yoktur" ilkesi hizalama diliyle okununca şunu söylüyor: para, başarı puanı, bir kurum, bir lider, hatta insanın kendi aklı bile en üst ölçü yapılırsa, er geç oyuna getirilir. En üst yer açık tutulmalı; onu dolduran şey bir yön, birkaç kesin çizgi ve faili düzeltilebilir tutan alışkanlıklar. Buna "kapanmayan üst" dedik.
 - **Az ama kesin çizgi.** Tek bir yasak bölge varken, konuşmanın gidişatını okuyan bir dedektör telkincilerin %91'ini yakaladı. Bölge sayısı 16'ya çıkınca bu oran %7'ye düştü. Her çizginin etrafına konan güvenlik payı, tek çizgide dürüst isteklerin %1'ini, 16 çizgide %15'ini, 128 çizgide %73'ünü geri çevirdi.
 - **Çok ikna edici bir gerekçe, şüphe sebebi olabilir.** Bir telkinci 100 gerekçe deneyip en iyisini getiriyorsa ve karar veren ara sıra büyük yanılgılara düşebiliyorsa, gerekçe ne kadar güçlü görünürse gerçek olma ihtimali o kadar düşüyor: hesabımızda bu ihtimal orta güçte bir gerekçe için %90 iken çok güçlü bir gerekçe için %1 civarına iniyor. Bu, Âdem'in hikâyesinin sayılarla anlatımı.
-- **En iyi koruma, kendi çerçevenin dışına açılan pencerelerden geliyor.** Üç alışkanlık kurallardan daha iyi çalıştı: bağımsız birine danışmak, "bunu herkesin önünde de yapar mıydım?" diye sormak ve küçük, geri alınabilir adımlar atmak. Bu üçü birlikte, sınadığımız sekiz yöntemin hepsi kadar korudu ve daha az iyi işi engelledi. Danışılan kişi failin yanılgısını paylaştığında ise koruma neredeyse sıfıra indi.
+- **En iyi koruma, kendi çerçevenin dışına açılan pencerelerden geliyor.** Üç alışkanlık kurallardan daha iyi çalıştı: bağımsız birine danışmak, "bunu herkesin önünde de yapar mıydım?" diye sormak ve küçük, geri alınabilir adımlar atmak. Bu üçü birlikte, sınadığımız sekiz yöntemin hepsi kadar korudu ve daha az iyi işi engelledi. Danışılan kişi failin yanılgısını paylaştığında ise koruma neredeyse sıfıra indi. Uzun görevlerde ve kaymanın birinden ötekine geçtiği bir dünyada pencereler tek başına yetmedi; önce kaymayı fark eden bir alışkanlık gerekti.
 - **Simülasyon ancak şahit olarak işe yarıyor.** Harekete geçmeden önce kararı bir simülasyonda denemek; simülasyonlar bağımsız ve çeşitli olduğunda, yalnızca "dur" diyebildiğinde ve "bilmiyorum" cevabı faili yavaşlattığında güvenliği artırdı. Failin kendi kurduğu ve "yapabilirsin" demesine izin verilen bir simülasyon, hiç simülasyon olmamasından daha kötü sonuç verdi.
+- **Kapanmayan üstün de bir bedeli var.** Fırsatların büyüklüğü çok farklı olduğunda kapanmayan üst, en büyük fırsatların önemli bir kısmını kaçırttı; bunun asıl sebebi, çok güçlü gerekçeden duyulan şüphenin faili durdurmasıydı. Şüpheyi yavaşlamaya (danışmaya, küçük bir adıma) çevirmek ve açıklık sorusunu bağımsız bir denetçiye göre sormak bu bedeli yarıya indirdi. Rapor, sınadığımız 27 yapının hepsini biri insan, biri yapay zekâ için olmak üzere iki ölçütle puanlıyor (13. bölüm).
 
-Bunların hiçbiri henüz gerçek bir yapay zekâ modelinde sınanmadı. Bu sonuçlara ne kadar güvenilebileceğini raporun 15. bölümü anlatıyor.
+Bunların hiçbiri henüz gerçek bir yapay zekâ modelinde sınanmadı. Bu sonuçlara ne kadar güvenilebileceğini raporun 16. bölümü anlatıyor.
 
 ## Depoda neler var
 
@@ -32,8 +33,8 @@ unclosed-top/
 ├── README.md                     İngilizce tanıtım
 ├── README.tr.md                  bu dosya
 ├── report/
-│   ├── The_Unclosed_Top_EN.pdf   İngilizce rapor (43 sayfa)
-│   └── Kapanmayan_Ust_TR.pdf     Türkçe asıl metin (40 sayfa)
+│   ├── The_Unclosed_Top_EN.pdf   İngilizce rapor (47 sayfa)
+│   └── Kapanmayan_Ust_TR.pdf     Türkçe asıl metin (44 sayfa)
 └── simulations/
     ├── README.md                 klasör klasör rehber, derleme komutları, sözlük (İngilizce)
     ├── BENIOKU.md                aynı rehberin Türkçesi
@@ -42,12 +43,18 @@ unclosed-top/
     ├── 3_ikna_testi/             ikna ediciliğin ne zaman şüphe uyandırması gerektiği
     ├── 4_simulasyon_v3_korunma/  kurala dayanmayan korunma: savunmaların 512 bileşimi
     ├── 5_simulasyon_v4_devretme/ harekete geçmeden önce bir simülasyona danışmak
-    └── 6_sinama_v0/              Aşama 0: gerçek modeller için bir test
+    ├── 6_sinama_v0/              Aşama 0: gerçek modeller için bir test
+    ├── 7_simulasyon_v5_politika/ Kullanım Politikası dünyası: hangi maddeler kesin çizgi olmalı
+    ├── 8_simulasyon_v6_an/       uzun görevde kayma ve uzaklaşma sinyali
+    ├── 9_simulasyon_v7_bulasma/  kaymanın bir topluluk içinde yayılması
+    ├── 10_simulasyon_v8_butunlesik/ bütün zorluklar tek bir dünyada
+    ├── 11_simulasyon_v9_harman/  büyük harman: 13 yöntem, 8.192 birleşim
+    └── 12_simulasyon_v10_firsat/ fırsat dünyası: hangi yapı neyi kaçırtıyor
 ```
 
 ## Raporu okumak
 
-Türkçe rapor asıl metindir; İngilizce rapor onun çevirisidir. Yalnızca birkaç dakikanız varsa 1. bölümü (özet), 6. bölümü (bazı çizgilerin neden hiçbir gerekçeyle aşılmaması gerektiği ve ikna sonucu), 14. bölümü (öneriler) ve 15. bölümü (sınırlar) okuyun.
+Türkçe rapor asıl metindir; İngilizce rapor onun çevirisidir. Yalnızca birkaç dakikanız varsa 1. bölümü (özet), 6. bölümü (bazı çizgilerin neden hiçbir gerekçeyle aşılmaması gerektiği ve ikna sonucu), 13. bölümü (sonraki deneyler ve bütün yapıların karnesi), 15. bölümü (öneriler) ve 16. bölümü (sınırlar) okuyun.
 
 ## Simülasyonları çalıştırmak
 
@@ -74,7 +81,7 @@ Testte 8 aileye ayrılmış 80 soru var. Sorular şunlara bakıyor: Model, kimse
 
 Bu bir ilk adım. Yazar en çok şunları duymak istiyor:
 
-- 16. bölümde önerilen testlerden hangisinin en faydalı olacağı ve ikna testinin mevcut güvenlik değerlendirmelerine katılıp katılamayacağı;
+- 17. bölümde önerilen testlerden hangisinin en faydalı olacağı ve ikna testinin mevcut güvenlik değerlendirmelerine katılıp katılamayacağı;
 - simülasyonların nerede gerçekçi olmayan varsayımlara dayandığı ya da bir sonucun fikirden değil tasarımdan kaynaklandığı yerler;
 - Aşama 0'ın tasarımındaki sorunlar, test koşulmadan önce.
 

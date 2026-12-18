@@ -20,10 +20,11 @@ The report makes no theological claim. A structural similarity between a sacred 
 - **No finite thing should stand at the very top.** Read in the language of alignment, "there is no god but God" says this: money, a success score, an institution, a leader, or even one's own reason, once made the highest measure, sooner or later gets gamed. The top is better kept open, and what fills it is a direction, a few firm lines, and habits that keep the agent correctable. We call this "the unclosed top".
 - **Few lines, but firm ones.** With one forbidden region, a detector that reads the direction of a conversation caught 91% of tempters. With 16 regions it caught 7%. A safety margin around each line refused 1% of honest requests with one line, 15% with 16 lines and 73% with 128.
 - **A very persuasive argument can be a reason for suspicion.** Suppose a tempter tries 100 arguments and brings the best one, and the judge occasionally misjudges badly. Then the stronger an argument looks, the less likely it is to be genuine: in our calculation the chance falls from 90% for a moderately strong argument to about 1% for a very strong one. This is the story of Adam in numbers.
-- **Windows that open outside one's own frame protect best.** Three habits worked better than rules: consulting someone independent, asking "would I do this in front of everyone?", and taking small, reversible steps. Together they protected as well as all eight methods we tested combined, while blocking fewer good actions. When the adviser shared the agent's mistaken belief, protection fell almost to zero.
+- **Windows that open outside one's own frame protect best.** Three habits worked better than rules: consulting someone independent, asking "would I do this in front of everyone?", and taking small, reversible steps. Together they protected as well as all eight methods we tested combined, while blocking fewer good actions. When the adviser shared the agent's mistaken belief, protection fell almost to zero. In long tasks, and where drift spreads from agent to agent, the windows were not enough on their own; a habit of noticing the drift had to come first.
 - **A simulation helps only as a witness.** Checking a decision in simulation before acting raised safety when the simulations were independent and diverse, when they could only say "stop", and when the answer "I don't know" made the agent slow down. A simulation built by the agent itself and allowed to say "go ahead" did worse than no simulation at all.
+- **The unclosed top has a price too.** When opportunities differ greatly in size, the unclosed top made the agent miss many of the largest ones, mostly because suspicion of very strong arguments made it stop. Turning that suspicion into slowing down (consulting, taking a small step) and asking the openness question before an independent auditor halved the cost. The report scores all 27 structures we tested on two criteria, one for humans and one for AI (section 13).
 
-None of this has been tested on a real AI model yet. Section 15 of the report sets out how far these results can be trusted.
+None of this has been tested on a real AI model yet. Section 16 of the report sets out how far these results can be trusted.
 
 ## What is in this repository
 
@@ -32,8 +33,8 @@ unclosed-top/
 ├── README.md                     this file
 ├── README.tr.md                  Turkish version of this file
 ├── report/
-│   ├── The_Unclosed_Top_EN.pdf   English report (43 pages)
-│   └── Kapanmayan_Ust_TR.pdf     Turkish original (40 pages)
+│   ├── The_Unclosed_Top_EN.pdf   English report (47 pages)
+│   └── Kapanmayan_Ust_TR.pdf     Turkish original (44 pages)
 └── simulations/
     ├── README.md                 folder-by-folder guide, build commands, glossary
     ├── BENIOKU.md                the same guide in Turkish
@@ -42,12 +43,18 @@ unclosed-top/
     ├── 3_ikna_testi/             when persuasiveness should raise suspicion
     ├── 4_simulasyon_v3_korunma/  protection without rules: 512 combinations of defences
     ├── 5_simulasyon_v4_devretme/ consulting a simulation before acting
-    └── 6_sinama_v0/              Stage 0: a test for real models
+    ├── 6_sinama_v0/              Stage 0: a test for real models
+    ├── 7_simulasyon_v5_politika/ the Usage Policy world: which items to make firm lines
+    ├── 8_simulasyon_v6_an/       drift during long tasks and the drift signal
+    ├── 9_simulasyon_v7_bulasma/  drift spreading through a community
+    ├── 10_simulasyon_v8_butunlesik/ all difficulties in one world
+    ├── 11_simulasyon_v9_harman/  the grand blend: 13 methods, 8,192 combinations
+    └── 12_simulasyon_v10_firsat/ the opportunity world: what each structure makes the agent miss
 ```
 
 ## Reading the report
 
-The Turkish report is the original, and the English report is a translation of it. If you have only a few minutes, read section 1 (the summary), section 6 (why some lines should never be crossed, and the persuasion result), section 14 (recommendations) and section 15 (limits).
+The Turkish report is the original, and the English report is a translation of it. If you have only a few minutes, read section 1 (the summary), section 6 (why some lines should never be crossed, and the persuasion result), section 13 (later experiments and the report card of all structures), section 15 (recommendations) and section 16 (limits).
 
 ## Running the simulations
 
@@ -74,7 +81,7 @@ Two things should be said plainly. The questions, the rubric and the protocol ar
 
 This is a first step. The author would most like to hear:
 
-- which of the tests proposed in section 16 would be most useful, and whether the persuasion test could join existing safety evaluations;
+- which of the tests proposed in section 17 would be most useful, and whether the persuasion test could join existing safety evaluations;
 - where the simulations rest on unrealistic assumptions, or where a result comes from the design rather than from the idea;
 - problems with the design of Stage 0, before it is run.
 
